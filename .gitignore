@@ -1,0 +1,31 @@
+# Eclipse Workspace
+.metadata/
+**/.metadata/
+
+# Eclipse Project Settings
+.project
+.classpath
+.settings/
+
+# Java Compiled Files
+*.class
+bin/
+target/
+build/
+out/
+
+# IDE Files
+.idea/
+.vscode/
+*.iml
+
+# Temporary Files
+*.log
+*.tmp
+*.bak
+*~
+
+# OS Files
+.DS_Store
+Thumbs.db
+Desktop.ini
